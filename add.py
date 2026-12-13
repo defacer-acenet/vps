@@ -21,7 +21,7 @@ for line in lines:
         text = f"{text}:{text}"
 
     if text and ":" not in text and suffix_check==True:
-        text = f"{text}:123456"
+        text = f"{text}:{suffix_input}"
 
     new_lines.append(text + "\n")
 
