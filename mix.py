@@ -16,4 +16,4 @@ with open(args.output, "w", encoding="utf-8") as f:
     f.writelines(lines)
 
 print(f"[+] Shuffled {len(lines)} lines")
-print(f"[+] Saved to: {args.output}"
+print(f"[+] Saved to: {args.output}")
