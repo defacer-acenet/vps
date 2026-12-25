@@ -14,7 +14,7 @@ if not args.prefix.isdigit() or len(args.prefix) != 3:
 if args.count <= 0:
     parser.error("Số lượng phải lớn hơn 0")
 
-with open(args.output, "w", encoding="utf-8") as f:
+with open(args.output, "a", encoding="utf-8") as f:
     for _ in range(args.count):
         suffix = ''.join(str(random.randint(0, 9)) for _ in range(7))
         number = args.prefix + suffix
